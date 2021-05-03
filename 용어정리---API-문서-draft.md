@@ -2,7 +2,7 @@
   - Team
     - Player
 
--Game
+- Game
   - id
   - myTeamId (user가 선택한 팀의 id)
   - counterTeamId
