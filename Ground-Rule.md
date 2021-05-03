@@ -29,5 +29,5 @@
    - be-dev
 - feature
 - upstream
-   - merge된 이후에 한 명이 rebase, 나머지 팀원은 pull
+   - merge된 이후에 한 명이 TEAM-11 브랜치에 rebase, 나머지 팀원은 pull
 
