@@ -20,14 +20,16 @@
 - 용어, 데이터 등 같이 합의 &rarr; 계속 발전시키는 방향으로
 
 ### 📌 브랜치 전략
-![브랜치 규칙](https://user-images.githubusercontent.com/68000537/116843870-47e23180-ac1c-11eb-8380-8a362b36cd86.png)
+
 - TEAM-11 
   - default branch
   - 최종 작업 브랜치
-- develop 
-   - fe-dev
-   - be-dev
+- fe-dev
+- be-dev
 - feature
+  - issue 번호를 넣어서 네이밍
+    (e.g. fe-1, be-3)
+  - 각 기능별로 브랜치를 만들어서 작업
 - upstream
    - merge된 이후에 한 명이 TEAM-11 브랜치에 rebase, 나머지 팀원은 pull
 
