@@ -1,4 +1,3 @@
-
 - Game
   - Team
     - Player
@@ -12,15 +11,25 @@
 - Team
   - id 
   - name 
+  - teamScore (List)
+
+- TeamGameScore
+  - teamId
+  - inning
+  - score (int)
 
 - Player
   - id
   - name
+  - teamId
+  
+- PlayerGameInfo
+  - playerId
+  - average (타율: 안타/타석(뇌피셜))
   - battingOrder
   - pa(타석, plate appearance)
   - hits
   - out
-  - average (타율: 안타/타석(뇌피셜))
 
 게임첫화면: teamList만 보내드리면 됨.
 `List<Team>`형태로
