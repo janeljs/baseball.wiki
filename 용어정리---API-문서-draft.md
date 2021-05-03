@@ -14,6 +14,7 @@
   - teamScore (List)
 
 - TeamGameScore
+  - id
   - teamId
   - inning
   - score (int)
