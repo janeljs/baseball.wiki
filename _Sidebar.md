@@ -20,3 +20,12 @@
 
 </div>
 </details>
+
+<details>
+<summary>✨컴포넌트 구조</summary>
+<div markdown="1">       
+
+- [바로가기](https://drive.google.com/file/d/1CPU1pMamyeB1LXrCV6YX-mrxHb03bHdm/view?usp=sharing)
+
+</div>
+</details>
