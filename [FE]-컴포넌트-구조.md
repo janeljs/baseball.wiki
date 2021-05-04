@@ -1,1 +1,1 @@
-[바로가기](https://app.diagrams.net/#G1CPU1pMamyeB1LXrCV6YX-mrxHb03bHdm)
+[바로가기](https://drive.google.com/file/d/1CPU1pMamyeB1LXrCV6YX-mrxHb03bHdm/view?usp=sharing)
