@@ -1,1 +1,1 @@
-Welcome to the baseball wiki!
+아델라, 이브, 제인, 정이 함께하는 야구게임 만들기!
