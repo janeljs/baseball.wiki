@@ -1,1 +1,0 @@
-[바로가기](https://drive.google.com/file/d/1CPU1pMamyeB1LXrCV6YX-mrxHb03bHdm/view?usp=sharing)
