@@ -19,7 +19,7 @@
 ### response: 다음 선수의 정보 + 전체
 ```json
 {
-    "nextPitcher": {
+    "nextHitter": {
         "playerBattingOrder": 2,
         "teamId": 1,
         "playerName": "Eve",
