@@ -22,23 +22,23 @@
     "nextHitter": {
         "playerBattingOrder": 2,
         "teamId": 1,
-        "playerName": "Eve",
+        "playerName": "류현진",
         "historyList": [
         ]
      }
     "pitcher": {
         "role": "Pitcher",
-        "name": "Jung",
+        "name": "최동원",
         "pitchCount": 39,
-        "plateAppearances": 1,
-        "hits": 0
+        "plateAppearances(필요없음)": 1,
+        "hits(필요없음)": 0
     },
     "hitter": {
         "role": "Hitter",
-        "name": "Jane",
-        "pitchCount": 0,
-        "plateAppearances": 1,
-        "hits": 0
+        "name": "류현진",
+        "pitchCount(필요없음)": 0,
+        "plateAppearances(타석)": 1,
+        "hits(안타)": 0
     },
     "teamLog": {
         "playerHistory": [
