@@ -14,7 +14,7 @@
 - [0510](https://github.com/janeljs/baseball/wiki/0510-%ED%9A%8C%EC%9D%98)
 - 0513
    - [[FE]0513](https://github.com/janeljs/baseball/wiki/%5BFE%5D-0513-%ED%9A%8C%EC%9D%98)
-- [0514]
+- [0514](https://github.com/janeljs/baseball/wiki/0514-%ED%9A%8C%EC%9D%98)
 </div>
 </details>
 
