@@ -15,6 +15,7 @@
 - 0513
    - [[FE]0513](https://github.com/janeljs/baseball/wiki/%5BFE%5D-0513-%ED%9A%8C%EC%9D%98)
 - [0514](https://github.com/janeljs/baseball/wiki/0514-%ED%9A%8C%EC%9D%98)
+   - [front-end 발표 자료](https://github.com/janeljs/baseball/wiki/0514-front-end-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84-%EC%9E%90%EB%A3%8C)
 </div>
 </details>
 
